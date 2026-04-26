@@ -1,0 +1,485 @@
+{
+    "metadata": {
+    "title": "Abenda Stores",
+    "description": "Your integrated world of sewing supplies, fabrics, machines, and everything you need for your creativity at Abenda Stores."
+  },
+  "nav": {
+    "home": "Home",
+    "search": "Search for fabrics, needles, machines",
+    "login": "Login",
+    "myAccount": "My Account",
+    "wishlist": "Wishlist",
+    "cart": "Cart",
+    "logout": "Logout",
+    "viewAll": "View All"
+  },
+  "hero": {
+    "title": "Your integrated world of sewing supplies",
+    "subtitle": "Discover the best fabrics, latest accessories, and all sewing machines and embroidery tools you need for your creativity",
+    "cta": "Buy now"
+  },
+  "categories": {
+    "title": "Categories"
+  },
+  "home": {
+    "newArrivals": "New Arrivals",
+    "bestSellers": "Best Sellers",
+    "recommended": "Recommended For You",
+    "viewAll": "View All"
+  },
+  "listing": {
+    "sortBy": "Sort by",
+    "defaultSort": "Default Sorting",
+    "mostPopular": "Most Popular",
+    "priceLowToHigh": "Price: Low to High",
+    "priceHighToLow": "Price: High to Low",
+    "priceLowToHighShort": "Price: Low",
+    "priceHighToLowShort": "Price: High",
+    "showing": "Showing",
+    "product": "product",
+    "of": "of",
+    "searchPlaceholder": "Search fabrics, needles..."
+  },
+  "auth": {
+    "phone": {
+      "title": "Welcome to Abenda Store!",
+      "subtitle": "Enter your phone number and you will receive a verification code to activate your account",
+      "phonePlaceholder": "Enter phone number",
+      "submitButton": "Send verification code"
+    },
+    "otp": {
+      "title": "Enter verification code",
+      "subtitle": "Enter the verification code sent to the following number",
+      "editText": "Edit",
+      "resendText": "Resend code",
+      "submitButton": "Confirm",
+      "tooManyAttempts": "Too many attempts. Please try again later."
+    },
+    "register": {
+      "title": "Enter your personal information",
+      "nameLabel": "Full name",
+      "namePlaceholder": "John Doe",
+      "mobileNumberLabel": "Mobile Number",
+      "countryLabel": "Country",
+      "countryPlaceholder": "Select country",
+      "cityLabel": "City",
+      "cityPlaceholder": "Select city",
+      "noCitiesFound": "No cities found for this country",
+      "addressLabel": "Detailed address",
+      "addressPlaceholder": "King Fahd Street",
+      "cancelButton": "Cancel",
+      "saveButton": "Save",
+      "termsAgreement": "I agree to",
+      "termsLink": "Terms & Conditions",
+      "validation": {
+        "nameRequired": "Name is required",
+        "nameTooShort": "Name is too short",
+        "countryRequired": "Please select a country",
+        "cityRequired": "Please select a city",
+        "addressRequired": "Address is required",
+        "addressTooShort": "Please enter a detailed address",
+        "termsRequired": "You must agree to the terms and conditions"
+      }
+    },
+    "success": {
+      "loginSuccess": "Successfully logged in",
+      "registerSuccess": "Successfully registered",
+      "dataAddedSuccess": "Data added successfully"
+    }
+  },
+  "policies": {
+    "title": "Terms & Conditions",
+    "tabs": {
+      "returnPolicy": "Return & Refund Policy",
+      "shippingPolicy": "Shipping Policy",
+      "termsConditions": "Terms & Conditions",
+      "privacyPolicy": "Privacy & Security Policy"
+    },
+    "returnPolicy": {
+      "title": "Return & Refund Policy",
+      "introduction": "Introduction: At \"Abandeh Stores\", we ensure your complete satisfaction. Given the delicate nature of our products, we have set a clear policy ensuring rights for all parties.",
+      "frameWork": {
+        "title": "1- Time Frame:",
+        "points": [
+          "The customer has the right to request a product return within 3 days from the date of receipt."
+        ]
+      },
+      "conditions": {
+        "title": "2- Acceptance Conditions (Excluded Products):",
+        "description": "For public health and product quality, the product must be in its original condition for return. The following cannot be returned or exchanged:",
+        "points": [
+          "Fabrics and trims cut specifically upon customer request (by meter).",
+          "Wool and threads if their plastic wrapping is opened or partially used.",
+          "Needles and direct personal use tools.",
+          "Products damaged due to misuse."
+        ]
+      },
+      "refundMethod": {
+        "title": "3- Refund Method:",
+        "description": "We adopt flexibility in dealing to ensure customer comfort, and the process is as follows:",
+        "points": [
+          "For electronically paid orders (credit cards), the amount is returned to the same card used for purchase. The process usually takes up to 14 business days depending on the issuing bank's procedures.",
+          "For Cash on Delivery orders, the amount is refunded in cash via the shipping company representative upon receiving the returned product from the customer, or the customer is contacted to determine a suitable and flexible transfer method such as bank transfer or financial wallets as agreed upon."
+        ]
+      },
+      "shippingCosts": {
+        "title": "4- Return Shipping Costs:",
+        "points": [
+          "In case of a store error or manufacturing defect: \"Abandeh Stores\" bears all shipping costs.",
+          "In case the customer wishes (change of mind) and the product is intact: The customer bears the shipping cost, and the original delivery fees are deducted from the refunded amount."
+        ]
+      },
+      "warranty": {
+        "title": "5- Warranty:",
+        "description": "Warranty applies to electronic products and machines as mentioned in the product description page for each item separately. Please review product details before purchase to confirm warranty existence and its one-year duration."
+      }
+    },
+    "shippingPolicy": {
+      "title": "Shipping Policy",
+      "serviceAreas": {
+        "title": "1- Service Areas:",
+        "description": "We deliver to all governorates of the Hashemite Kingdom of Jordan, in addition to international shipping."
+      },
+      "localShipping": {
+        "title": "2- Local Shipping Options & Rates:",
+        "description": "We are committed to super-fast delivery to all governorates:",
+        "standard": {
+          "title": "Standard Shipping:",
+          "cost": "Cost: 2 JOD only.",
+          "time": "Expected Time: Within 24 hours from the order shipping date."
+        },
+        "express": {
+          "title": "Express Shipping:",
+          "cost": "Cost: 5 JOD.",
+          "time": "Expected Time: Within 12 hours from the order shipping date."
+        }
+      },
+      "internationalShipping": {
+        "title": "3- International Shipping:",
+        "points": [
+          "International shipping cost is not fixed and depends on (Package Weight + Destination Country).",
+          "Mechanism: Upon completing the order, our team will calculate the shipping cost and send you a notification (via WhatsApp/Website).",
+          "You can accept or reject the shipping cost through the website before completing the final payment and shipping the order."
+        ]
+      },
+      "tracking": {
+        "title": "5- Order Tracking:",
+        "description": "Order status notifications (Received, Processing, Out for Delivery) will be sent via WhatsApp to our registered number."
+      }
+    },
+    "termsConditions": {
+      "title": "Terms & Conditions",
+      "cancellation": {
+        "title": "1- Order Cancellation:",
+        "description": "The customer has the right to cancel the order and receive a full refund if the order is \"Processing\" and has not yet been handed over to the shipping company. This is done by contacting us directly through approved service channels."
+      },
+      "pricing": {
+        "title": "2- Prices and Product Availability:",
+        "points": [
+          "Prices displayed are in Jordanian Dinar and include tax.",
+          "We ensure product stock accuracy, but in case a product is ordered and is out of stock, the customer will be contacted to suggest an alternative or refund immediately."
+        ]
+      },
+      "colors": {
+        "title": "3- Color Accuracy:",
+        "description": "Please note that wool, threads, and fabric colors displayed on the site may differ slightly from reality depending on your device screen settings and photography resolution."
+      },
+      "law": {
+        "title": "4- Applicable Law:",
+        "description": "These terms are governed and interpreted according to the laws of the Hashemite Kingdom of Jordan."
+      }
+    },
+    "privacyPolicy": {
+      "title": "Privacy & Security Policy",
+      "dataCollection": {
+        "title": "1- Data We Collect:",
+        "description": "We collect basic information necessary to complete your order and deliver it (Name, Phone Number, Precise Address)."
+      },
+      "paymentSecurity": {
+        "title": "2- Electronic Payment Security:",
+        "points": [
+          "We do not store your credit card data at all.",
+          "All payment transactions are done through secure, encrypted, and licensed third-party payment gateways operating in Jordan."
+        ]
+      },
+      "dataUsage": {
+        "title": "3- Data Usage:",
+        "points": [
+          "We use your phone number to contact you regarding your order status and to send delivery notifications via WhatsApp.",
+          "We do not share your personal data with any third party except shipping companies for delivery purposes only."
+        ]
+      }
+    }
+  },
+  "footer": {
+    "aboutTitle": "About Store",
+    "categoriesTitle": "Categories",
+    "contactTitle": "Contact Us",
+    "viewMore": "View More",
+    "copyright": "All rights reserved © Abenda 2026"
+  },
+  "cart": {
+    "cart_step": "Cart",
+    "shipping_step": "Shipping",
+    "payment_step": "Payment",
+    "cart_items": "Items",
+    "empty_cart_title": "Your cart is empty",
+    "empty_cart_description": "You can continue browsing products",
+    "continue_shopping": "Continue Shopping",
+    "color": "Color",
+    "size": "Size",
+    "model": "Model",
+    "brand": "Brand",
+    "material": "Material",
+    "thread_thickness": "Thread",
+    "shape": "Shape",
+    "warranty": "Warranty",
+    "months": "months",
+    "hours": "hours",
+    "offer_price": "Offer Price",
+    "original_price": "Original Price",
+    "out_of_stock": "Out of stock",
+    "max_quantity_reached": "Max quantity reached",
+    "currency": "JOD",
+    "coupon_code": "Coupon Code",
+    "enter_coupon_placeholder": "Enter coupon code",
+    "apply": "Apply",
+    "enter_coupon": "Please enter coupon code",
+    "coupon_applied": "Coupon applied successfully",
+    "invalid_coupon": "Invalid coupon code",
+    "coupon_error": "Error verifying coupon",
+    "coupon_removed": "Coupon removed",
+    "discount": "Discount",
+    "order_summary": "Order Summary",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "shipping": "Shipping",
+    "shipping_note": "Shipping cost will be calculated in the next step",
+    "proceed_to_shipping": "Proceed to Payment",
+    "shipping_address": "Shipping Address",
+    "select_address": "Please select an address",
+    "no_addresses": "No addresses found",
+    "default": "Default",
+    "shipping_method": "Shipping Method",
+    "local_shipping_only": "Local shipping available",
+    "standard_shipping": "Standard Shipping",
+    "fast_shipping": "Fast Shipping",
+    "free": "Free",
+    "international_shipping": "International Shipping",
+    "international_shipping_note": "We will contact you and inform you of the order cost before confirming payment",
+    "price_determined_later": "International shipping cost will be calculated based on product weight and delivery address",
+    "calculated_later": "Calculated later",
+    "payment_method": "Payment Method",
+    "cash_on_delivery": "Cash on Delivery",
+    "cash_on_delivery_desc": "Pay cash when you receive your order",
+    "online_payment": "Online Payment",
+    "online_payment_desc": "Pay using credit card or digital wallet",
+    "payment_note": "By clicking 'Place Order' you agree to the store's terms and conditions",
+    "continue_to_payment": "Continue to Payment",
+    "local_shipping": "Local Shipping",
+    "back": "Back",
+    "back_to_cart": "Back to Cart",
+    "place_order": "Place Order",
+    "processing": "Processing...",
+    "order_success": "Order placed successfully",
+    "order_error": "Error placing order"
+  },
+  "profile": {
+    "myAccount": "My Account",
+    "general": "General",
+    "myOrders": "My Orders",
+    "personalInfo": "Personal Information",
+    "addresses": "Addresses",
+    "notifications": "Notifications",
+    "wishlist": "Wishlist",
+    "orders": "Order History",
+    "trackOrder": "Track Order",
+    "returns": "Returns",
+    "logout": "Logout",
+    "edit": {
+      "title": "Profile",
+      "subtitle": "Manage your personal account information",
+      "contactInfo": "Contact Information",
+      "personalDetails": "Personal Details",
+      "emailLabel": "Email",
+      "emailPlaceholder": "example@email.com",
+      "phoneLabel": "Mobile Number",
+      "phoneNote": "The number used to verify your account and login",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "birthdateLabel": "Date of Birth",
+      "birthdatePlaceholder": "Select date",
+      "genderLabel": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "updateButton": "Update Information",
+      "updateSuccess": "Information updated successfully",
+      "updateError": "Failed to update information"
+    },
+    "addressPage": {
+      "title": "Addresses",
+      "subtitle": "Manage your delivery addresses",
+      "addAddress": "Add Address",
+      "defaultAddress": "Default Address",
+      "editAddress": "Edit Address",
+      "deleteAddress": "Delete Address",
+      "anotherNameLabel": "Full Name",
+      "anotherNamePlaceholder": "Enter name",
+      "anotherPhoneLabel": "Phone Number",
+      "anotherPhonePlaceholder": "Enter phone number",
+      "countryLabel": "Country",
+      "countryPlaceholder": "Select country",
+      "cityLabel": "City",
+      "cityPlaceholder": "Select city",
+      "noCitiesFound": "No cities found for this country",
+      "addressLabel": "Detailed Address",
+      "addressPlaceholder": "King Fahd Street",
+      "saveButton": "Save",
+      "cancelButton": "Cancel",
+      "deleteConfirm": "Are you sure you want to delete this address?",
+      "deleteConfirmButton": "Delete",
+      "addSuccess": "Address added successfully",
+      "editSuccess": "Address updated successfully",
+      "deleteSuccess": "Address deleted successfully",
+      "edit": "Edit",
+      "delete": "Delete",
+      "error": "An unexpected error occurred",
+      "setDefault": "Set as default address",
+      "empty": {
+        "title": "No saved addresses",
+        "description": "Add a new address to facilitate delivery",
+        "button": "Add New Address"
+      }
+    }
+  },
+  "orders": {
+    "title": "Order History",
+    "subtitle": "Track your current orders and review your past purchases",
+    "filters": {
+      "all": "All",
+      "inProgress": "In Progress",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "status": {
+      "delivered": "Delivered",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "cancelled": "Cancelled",
+      "cancelledByAdmin": "Cancelled",
+      "cancelledByUser": "Cancelled"
+    },
+    "card": {
+      "orderNumber": "Order Number",
+      "date": "Date",
+      "productsCount": "Products Count",
+      "totalAmount": "Total Amount",
+      "currency": "JOD",
+      "orderDetails": "Order Details",
+      "trackShipment": "Track Shipment",
+      "returnShipment": "Return Shipment",
+      "cancelOrder": "Cancel Order"
+    },
+    "empty": {
+      "title": "No orders in your history",
+      "description": "You can follow your products browsing",
+      "button": "Continue Shopping"
+    },
+    "cancelDialog": {
+      "title": "Order Cancellation Reasons",
+      "reasonLabel": "Cancellation Reason",
+      "detailsLabel": "Additional Details",
+      "placeholder": "Select reason...",
+      "customReasonPlaceholder": "Write the cancellation reason...",
+      "submit": "Confirm Cancellation",
+      "cancel": "Back",
+      "success": "Order cancelled successfully",
+      "error": "Failed to cancel order"
+    },
+    "returnDialog": {
+      "title": "Return request for order",
+      "reasonLabel": "Return Reason",
+      "detailsLabel": "Additional Details",
+      "placeholder": "Select reason...",
+      "customReasonPlaceholder": "Write the return reason...",
+      "submit": "Save",
+      "cancel": "Cancel",
+      "success": "Return request submitted successfully",
+      "error": "Failed to submit return request"
+    },
+    "details": {
+      "title": "Track Orders",
+      "subtitle": "Review the progress of your current orders",
+      "enterOrderCode": "Enter order code",
+      "productList": "Product List",
+      "orderSummary": "Order Summary",
+      "total": "Total",
+      "products": "products",
+      "shippingCost": "Shipping Cost",
+      "discountAmount": "Discount Amount",
+      "finalTotal": "Final Total",
+      "finalTotalAfterDiscount": "Final Total After Discount",
+      "color": "Color",
+      "type": "Type",
+      "showCount": "Showing",
+      "of": "of",
+      "product": "product"
+    },
+    "tracking": {
+      "ordered": "Ordered",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "onTheWay": "On the Way",
+      "delivered": "Delivered",
+      "refused": "Refused"
+    },
+    "returns": {
+      "title": "Returns",
+      "subtitle": "All the orders that you have returned",
+      "totalReturns": "Total Returns",
+      "refunded": "Refunded",
+      "underReview": "Under Review",
+      "rejected": "Rejected",
+      "returnDate": "Return Date",
+      "returnReason": "Return Reason",
+      "refundAmount": "Refund Amount",
+      "orderNumber": "Order Number"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Receive updates about your orders and special offers",
+    "filters": {
+      "all": "All",
+      "read": "Read",
+      "new": "New",
+      "unread": "Unread"
+    },
+    "selectAll": "Select All",
+    "notificationsCount": "notifications",
+    "deleteAll": "Delete All",
+    "markAllRead": "Mark All Read",
+    "readAll": "Read All",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "empty": {
+      "title": "No notifications",
+      "description": "New notifications will appear here when they arrive"
+    }
+  },
+  "wishlist": {
+    "title": "My Wishlist",
+    "subtitle": "You have {count} products in your wishlist",
+    "emptyTitle": "No products in your wishlist",
+    "emptyDescription": "You can continue browsing products and add them here",
+    "continueShopping": "Continue Shopping",
+    "selectAll": "Select All",
+    "deleteAll": "Delete All",
+    "deleteAllConfirm": "Are you sure you want to remove all products from your wishlist?",
+    "deleteAllButton": "Delete All",
+    "cancelButton": "Cancel",
+    "successClear": "Wishlist cleared successfully",
+    "errorClear": "Failed to clear wishlist"
+  }
+}
